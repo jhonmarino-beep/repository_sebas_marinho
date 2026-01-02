@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "practical-bolt-462117-k9",
+  "private_key_id": "d2fcc0969abf695a2561bfa0c2f074ebf5cfb548",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCs2dOOmYrMdtmM\n4e2YKSDa0CfZ4ivbPF1K+VnJ3hRjVwJRlJ68svKfjD/bw076Zm1L9JHOhYAOcXe/\nWlB+hyXdRRgRpSyt3uE0PwaHXBuCbksx6bNNSQO7wTER187EnxK16dQAWXEcUaDD\ncetmWZgA5Bl2L73wFdhPAzEj0oP4wnzWaRvAQBsp0yOAYJULbeD08ErBxu7V/jG0\negb2azZ7qE4ASNU4JkdNhmbpW5Ij9pyhKOtefygwy2QxJnESQ2KSXwglq00gSNZC\npskc08YoWHaGNXRSYRn+mL2D68imlz+QsUf/cNbBBUq8k0nWja8SnGSncImoUM76\nfNjElXMtAgMBAAECggEAIODmPu+x2SaaRxQKj7DzEOwbSHSfBvq6fDJmA+H8WtEI\nHeB5OUeIoxSYaQMDmNm23IXO3kvCifzHXFyfhxHKAAbOhzy1/PSyPa/nXAQHL44v\nO3VKp97FmQcsgEpeiEQB2Rx7OP3KaCqWu9aFglh0c2bv+O0n4e0l0hG3XSsD82Mq\nbHEFX3pqo72IFh/FSy30ieZBowMYYyIu5B04j3fZhX3o00pHe796aUlwBCIAN/eL\nbC6HqbklmFupVUQ8Pczz0okJy0InJZqyqniM7IzckKiAJxH4ov2IOXDts0crxnIQ\nP1q6hztTHfSlGOMEgbUNdWwQqImHivf/Gsf34H0UgQKBgQDyQ+MqnB5SMyOpKvs/\nD5d3eQFOLC2/Va4yZF8J5vCDKyqfDewqx6mNWboEJT/ymDszDoFCi15VQ3I8/xex\noF7r11+Rd0G/21SlQyZLwCy9/c/yon7W/CGdWqWTZWL6wkdmsDlQmSEJe25DgM38\nRqBY3pAXTMJ4Qk/ux3wc9kuz/QKBgQC2pn7XIesdu39i7gVyBCZC4TM3X33tH+fM\nQTGv9GeU71OzmrE3cCOOcRH5wSaAAN+b7rKWdeD4rqWijlBEbzLBFK5Mk6J4Ck6A\npza8wQlApk0w5HM40I5cVowNE8v52LEhwAB9vv0ThO1r6O08tTqxIFfp3bxmfSLh\ns/IuQ2eq8QKBgQDtIHuykjqvdHS8OWDQeZ9lBmC7tkxU0jV+B3Zqx8u0Z8UBB+yY\ndvPDcga71gYAmvae49yrWKTNygWAJKN5biJar2VQia0mcDUqyU4rqP9iO5OVx21l\nWkZAsaANZJh8HzsqDOUcubV3hYQIuINmIW8DbV0WIUDb2vRIIKOf6YdxtQKBgF2V\ng0nhNCGAzy02PY4EuEHuNxq5D8FuZosOIFJCTMxPr7hHm2OHToCOSKKKJ5rQV8IC\nlHhpH4LroSxf9JqLyxqI6SGNR2JwDXb3tiESWxZH3ycc9jh3C2oeYhXVPd7e+ysK\nwHWtZOgaZLe0mdFQHilhJApMtVph5Xx1gbHYkYZRAoGAX7JdjgBGQ0X60c00J+0u\ndAns+/RwVABZgUJHBoi5Tr0tBAU5lgzJyrPHZBvSJ2sTQpLVUFf7vtUtZeQ/CVs6\n+6nib4aWeQs4JdsWhnqucp7lj23iEtuXs7kedX8L8nK6Mw+svKXdbsHF4Q8t2cQq\n1LoEeA2I5jXNyBFG7FEeiFo=\n-----END PRIVATE KEY-----\n",
+  "client_email": "python-google-sheet@practical-bolt-462117-k9.iam.gserviceaccount.com",
+  "client_id": "102988722921375528800",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/python-google-sheet%40practical-bolt-462117-k9.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
